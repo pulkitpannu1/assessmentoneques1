@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Corner Restaurant</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background-color:#f8f9fa;
+        }
+
+        .container{
+            width:80%;
+            margin:auto;
+        }
+
+        .header{
+            text-align:center;
+            background-color:#ff6b35;
+            color:white;
+            padding:20px;
+            border-radius:0 0 20px 20px;
+        }
+
+        .header img{
+            width:180px;
+            height:120px;
+            border-radius:15px;
+            margin-top:10px;
+        }
+
+        .card{
+            background:white;
+            margin:25px 0;
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 2px 8px rgba(211, 211, 211, 0.804);
+        }
+
+        h2{
+            color:#ff6b35;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        th,td{
+            border:1px solid gray;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background:#ff6b35;
+            color:white;
+        }
+
+        input,select{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+            border:1px solid gray;
+            border-radius:8px;
+        }
+
+        button{
+            background:#ff6b35;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#e85d2a;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>BAUJI DA DHABBA </h1>
+        <img src="restaurant.jpg" alt="Restaurant Image">
+    </div>
+
+    <div class="card">
+        <h2>About Restaurant</h2>
+        <p>
+            Food Corner Restaurant serves fresh and delicious meals in a
+            comfortable environment. We focus on quality food and friendly service.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Menu</h2>
+
+        <h3>Starters</h3>
+        <ul>
+            <li>French Fries</li>
+            <li>Spring Rolls</li>
+            <li>Tomato Soup</li>
+        </ul>
+
+        <h3>Main Course</h3>
+        <ol>
+            <li>Paneer Butter Masala</li>
+            <li>Veg Biryani</li>
+            <li>Butter Naan</li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <h2>Opening Hours</h2>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+            </tr>
+
+            <tr>
+                <td>Monday - Friday</td>
+                <td>10:00 AM - 10:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>Saturday - Sunday</td>
+                <td>11:00 AM - 11:00 PM</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Table Reservation</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Name">
+            <input type="email" placeholder="Enter Email">
+            <input type="date">
+
+            <select>
+                <option>1 Person</option>
+                <option>2 Persons</option>
+                <option>3 Persons</option>
+                <option>4+ Persons</option>
+            </select>
+
+            <button>Reserve Table</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
